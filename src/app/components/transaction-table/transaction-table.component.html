@@ -2,16 +2,16 @@
 <div style="display: row">
     <div style="width: 70%">
     <table z-table zType="striped" border="1" cellpadding="8">
-        <thead>
+        <thead z-table-head>
             <tr>
                 <!-- <th>ID</th> -->
-                <th>Type</th>
-                <th>Amount</th>
-                <th>Status</th>
-                <th>Time</th>
+                <th width="100">Type</th>
+                <th width="100">Amount</th>
+                <th width="100">Status</th>
+                <th width="100">Time</th>
             </tr>
         </thead>
-        <tbody>
+        <tbody z-table-body>
             @for (
             tx of transactions();
             track tx.id
@@ -23,7 +23,7 @@
                 <td> {{ tx.type }} </td>
                 <td> {{ tx.amount }} </td>
                 <td>  {{ tx.status }} </td>
-                <td>  {{ tx.timestamp }}  </td>
+                <td>  {{ tx.timestamp | date: 'mediumTime' }}  </td>
             </tr>
             }
     

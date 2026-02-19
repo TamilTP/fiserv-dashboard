@@ -16,6 +16,6 @@
     log of auditlogs();
     track log.timestamp
   ) {
-    <div>  {{ log.timestamp }} : {{ log.message }} </div>
+    <div>  {{ log.timestamp | date: 'mediumTime' }} : {{ log.message }} </div>
   }
 </div>

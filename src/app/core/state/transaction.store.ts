@@ -12,7 +12,6 @@ export class TransactionStore {
     private readonly processedIds = new Set<string>();
     public summary =  computed(()=>{
         const list = this._transactions();
-
         return {
             ACH: list.filter(
                 tx => tx.type === 'ACH'
