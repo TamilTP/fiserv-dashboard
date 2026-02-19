@@ -19,6 +19,7 @@
             <tr
             (click)="onSelectTransaction(tx)"
             style="cursor: pointer"
+            [ngStyle]="tx.status === 'PENDING' ? { background: 'yellow' } : { background : 'transparent' }"
           >
                 <td> {{ tx.type }} </td>
                 <td> {{ tx.amount }} </td>
