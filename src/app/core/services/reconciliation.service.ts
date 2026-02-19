@@ -12,7 +12,7 @@ export class ReconciliationService {
     submitTransaction(transaction: Transaction): void {
         this.transanctionStore.addOptimisticTransaction(transaction);
         setTimeout(()=>{
-            const success =  Math.random() > 0.5;
+            const success =  Math.random() > 0.3;
             if (success){
                 this.transanctionStore.updateTransactionStatus(
                     transaction.id,

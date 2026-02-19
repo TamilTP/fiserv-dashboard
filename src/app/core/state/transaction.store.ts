@@ -59,10 +59,6 @@ export class TransactionStore {
     }
 
     updateTransactionStatus(id: string, status: TransactionStatus): void {
-        if (this.processedIds.has(id)) {
-            console.warn( `Duplicate transaction ignored: ${id}`);
-            return;
-        }
         this.processedIds.add(id);
         this._transactions.update(
             list=> list.map((tx)=> tx.id === id ? { ...tx, status} : tx)
