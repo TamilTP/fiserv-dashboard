@@ -14,6 +14,21 @@ Angular CLI (v21 compatible)
 ``` bash
 npm install -g @angular/cli
 ```
+## Installation
+
+Clone the repository:
+
+git clone https://github.com/TamilTP/fiserv-dashboard.git
+
+Navigate to project folder:
+
+cd fiserv-dashboard
+
+
+Install dependencies:
+
+npm install
+
 ## Development server
 
 To start a local development server, run:
