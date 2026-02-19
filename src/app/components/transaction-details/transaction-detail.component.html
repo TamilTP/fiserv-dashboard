@@ -1,0 +1,35 @@
+@if (transaction()) {
+
+    <div class="drawer"> 
+        <h3>
+        Transaction Detail
+      </h3>
+  
+      <!-- <p>
+        ID: {{ transaction()?.id }}
+      </p> -->
+  
+      <p>
+        Type: {{ transaction()?.type }}
+      </p>
+  
+      <p>
+        Amount: {{ transaction()?.amount }}
+      </p>
+  
+      <p>
+        Status: {{ transaction()?.status }}
+      </p>
+  
+      <p>
+        Time: {{ transaction()?.timestamp }}
+      </p>
+  
+      <p>
+        Description:
+        {{ transaction()?.description }}
+      </p>
+  
+    </div>
+  
+  }

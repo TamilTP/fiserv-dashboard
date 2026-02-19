@@ -1,0 +1,39 @@
+<app-transaction-detail [transaction]="selectedTransaction()" />
+<div style="display: row">
+    <div style="width: 70%">
+    <table z-table zType="striped" border="1" cellpadding="8">
+        <thead>
+            <tr>
+                <!-- <th>ID</th> -->
+                <th>Type</th>
+                <th>Amount</th>
+                <th>Status</th>
+                <th>Time</th>
+            </tr>
+        </thead>
+        <tbody>
+            @for (
+            tx of transactions();
+            track tx.id
+            ) {
+            <tr
+            (click)="onSelectTransaction(tx)"
+            style="cursor: pointer"
+          >
+                <td> {{ tx.type }} </td>
+                <td> {{ tx.amount }} </td>
+                <td>  {{ tx.status }} </td>
+                <td>  {{ tx.timestamp }}  </td>
+            </tr>
+            }
+    
+        </tbody>
+    </table>
+</div>
+@if(role() === 'AUDIT CHECKER' || role() === 'ADMIN' ){
+    <div style="width: 30%">
+        <app-audit-sidebar />
+    </div>
+}
+</div>
+

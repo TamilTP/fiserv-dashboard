@@ -1,0 +1,14 @@
+
+    <h1>  Fiserv Fintech Dashboard </h1>
+    <p>  Streaming transactions... </p>
+    @if (role() === 'ADMIN'){
+        <z-button (click)="submitTransaction()">Submit Transaction</z-button>
+    }
+    <z-button (click)="getPost()">Fetch Post</z-button>
+    <div>
+        <z-button (click)="changeRole('ADMIN')">Admin</z-button>
+        <z-button (click)="changeRole('VISITOR')">Visitor</z-button>
+        <z-button (click)="changeRole('AUDIT CHECKER')">Audit</z-button>
+    </div>
+    <app-summary-panel />
+    <app-transaction-table />
